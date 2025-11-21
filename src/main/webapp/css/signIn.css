@@ -1,0 +1,93 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, white, #ffcccc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }    
+        
+        .signIn-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            width: 350px;
+        }
+        .signIn-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            margin-bottom: 6px;
+        }
+        input[type="text"], input[type="password"], select {
+            width: 100%;
+            padding: 10px;
+            box-sizing: border-box;
+            margin-bottom: 15px;
+            border: none;
+            background-color: #fdcdcd;
+            border-radius: 8px;
+        }
+        .btn {
+            width: 100%;
+            background-color: #e38989;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 3px;
+        }
+        .btn:hover{
+            background-color:#ff8b8b; 
+        }
+        .signUp-link {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 15px;
+        }
+
+        .signUp-link a {
+            color: #007BFF;
+            text-decoration: none;
+        }
+
+        .signUp-link a:hover {
+            text-decoration: none;
+        }
+        .notify{
+            color: red;
+            text-align: center;
+            padding-top: 10px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    background-color: #fdcdcd !important;
+    -webkit-box-shadow: 0 0 0px 1000px #fdcdcd inset !important;
+    box-shadow: 0 0 0px 1000px #fdcdcd inset !important;
+    -webkit-text-fill-color: black !important;
+}
+
+
+
+
+

@@ -1,0 +1,35 @@
+.movie-card-detail {
+    display: flex;
+    flex-direction: column; /* xếp thành 2 hàng */
+    gap: 30px;
+    margin: 50px auto;
+    max-width: 1000px;
+    padding: 25px;
+    border-radius: 15px;
+    background: #fff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.top-section {
+    display: flex;       /* đặt poster + info ngang hàng */
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.poster {
+    flex: 0 0 300px;     /* poster fix 300px, không giãn */
+}
+
+.poster img {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.info {
+    flex: 1;             /* info chiếm phần còn lại */
+}
+
+.showtime-section {
+    margin-top: 20px;
+}
